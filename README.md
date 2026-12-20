@@ -5,6 +5,7 @@ A project repository for portfolio.
 ## Project Structure
 
 - `.gitignore`
+- `README.md`
 - `assets/`
 - `favicon.svg`
 - `furry/`
